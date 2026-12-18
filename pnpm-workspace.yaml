@@ -4,7 +4,7 @@ sideEffectsCache: false # https://docs.cypress.io/app/get-started/install-cypres
 disallowWorkspaceCycles: true
 engineStrict: true
 verifyStoreIntegrity: true
-minimumReleaseAge: 0 # Disabled - all packages from minimumReleaseAgeExclude list
+minimumReleaseAge: 20160 # 20 days
 strictDepBuilds: true
 blockExoticSubdeps: true
 resolutionMode: time-based
@@ -44,14 +44,6 @@ overrides:
   'semver': '>=7.0.0'
 
 minimumReleaseAgeExclude:
-  # internal libs
-  - '@travelperksl/*'
-  - '@yokoy/*'
-  - '@yokoy-*'
-  - 'yokoy-*'
-  - '@travel.cloud/*'
-  - '@travel-cloud/*'
-
   - 'cypress@15.14.2'
   - 'systeminformation@5.31.6'
   - 'undici@6.24.0' # Required for vulnerabiliti mitigation. Remove after 25/04/26
